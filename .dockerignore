@@ -1,0 +1,58 @@
+# Docker 构建上下文排除项（上下文 = 仓库根目录）
+.git
+.gitignore
+node_modules
+**/node_modules
+.pnpm-store
+pnpm-debug.log*
+
+# 构建产物（容器内重新构建）
+**/dist
+**/build
+**/coverage
+**/*.tsbuildinfo
+
+# 运行时数据与密钥（绝不进入镜像）
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+data
+**/data
+uploads
+**/uploads
+backups
+**/backups
+.e2e-data
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Android / 移动端 / 测试产物（服务端镜像不需要）
+apps/mobile/android
+apps/mobile/src
+apps/mobile/public
+apps/mobile/index.html
+apps/mobile/vite.config.ts
+apps/mobile/vitest.config.ts
+e2e
+artifacts
+docs
+scripts
+playwright.config.ts
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# 临时文件与日志
+.tmp
+tmp
+temp
+*.log
+**/*.log
+e2e/artifacts

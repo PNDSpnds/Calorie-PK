@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="星星头像">
+  <title>星星</title>
+  <circle cx="80" cy="80" r="74" fill="#F7DDE4"/>
+  <!-- sparkles -->
+  <g fill="#FFF8EA">
+    <path d="M36 34 Q37 41 44 42 Q37 43 36 50 Q35 43 28 42 Q35 41 36 34 Z"/>
+    <path d="M130 42 Q131 47 136 48 Q131 49 130 54 Q129 49 124 48 Q129 47 130 42 Z"/>
+    <path d="M134 100 Q134.7 104 139 104.7 Q134.7 105.4 134 109.4 Q133.3 105.4 129 104.7 Q133.3 104 134 100 Z"/>
+    <circle cx="42" cy="118" r="2.6" opacity=".85"/>
+    <circle cx="124" cy="132" r="2.4" opacity=".8"/>
+  </g>
+  <!-- rounded star: fill + same-colour round-join stroke rounds the tips -->
+  <path d="M80 38 L93 66 L123.7 70 L101 91 L107 121 L80 106 L53 121 L59 91 L36.3 70 L67 66 Z" fill="#F8CE78" stroke="#F8CE78" stroke-width="12" stroke-linejoin="round"/>
+  <!-- highlight -->
+  <path d="M66 70 C70 60 78 53 88 50" fill="none" stroke="#FBE7B8" stroke-width="4.6" stroke-linecap="round" opacity=".9"/>
+  <!-- face -->
+  <circle cx="68" cy="86" r="3.7" fill="#3E423B"/>
+  <circle cx="92" cy="86" r="3.7" fill="#3E423B"/>
+  <circle cx="66.8" cy="84.8" r="1.1" fill="#FFFDF8"/>
+  <circle cx="90.8" cy="84.8" r="1.1" fill="#FFFDF8"/>
+  <path d="M74 96 Q80 102 86 96" fill="none" stroke="#3E423B" stroke-width="2.8" stroke-linecap="round"/>
+  <ellipse cx="59" cy="96" rx="4.6" ry="2.8" fill="#F29A8E" opacity=".6"/>
+  <ellipse cx="101" cy="96" rx="4.6" ry="2.8" fill="#F29A8E" opacity=".6"/>
+</svg>

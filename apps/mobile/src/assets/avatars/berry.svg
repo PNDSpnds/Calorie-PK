@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="莓果头像">
+  <title>莓果</title>
+  <circle cx="80" cy="80" r="74" fill="#FBEFD9"/>
+  <ellipse cx="80" cy="133" rx="30" ry="6" fill="#EFE0C6"/>
+  <!-- calyx (leaves on top) -->
+  <path d="M80 56 C80 48 81 42 84 36" fill="none" stroke="#5F7A58" stroke-width="5" stroke-linecap="round"/>
+  <path d="M80 58 C68 46 54 42 42 46 C46 58 60 64 78 62 Z" fill="#7C9473"/>
+  <path d="M80 58 C90 46 104 42 118 46 C114 58 100 64 82 62 Z" fill="#8FA984"/>
+  <path d="M80 58 C78 50 82 44 88 42 C90 48 88 54 84 59 Z" fill="#6E8A66"/>
+  <!-- berry body -->
+  <path d="M80 130 C58 122 44 104 44 84 C44 66 58 56 80 56 C102 56 116 66 116 84 C116 104 102 122 80 130 Z" fill="#E27E93"/>
+  <!-- highlight -->
+  <path d="M55 84 C55 73 62 64 73 61" fill="none" stroke="#F4B4C0" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+  <!-- seeds -->
+  <g fill="#FBE9C6" opacity=".92">
+    <ellipse cx="58" cy="74" rx="1.9" ry="2.7" transform="rotate(-22 58 74)"/>
+    <ellipse cx="102" cy="74" rx="1.9" ry="2.7" transform="rotate(22 102 74)"/>
+    <ellipse cx="66" cy="115" rx="1.8" ry="2.6" transform="rotate(-14 66 115)"/>
+    <ellipse cx="94" cy="115" rx="1.8" ry="2.6" transform="rotate(14 94 115)"/>
+  </g>
+  <!-- face -->
+  <circle cx="67" cy="90" r="3.7" fill="#3E423B"/>
+  <circle cx="93" cy="90" r="3.7" fill="#3E423B"/>
+  <circle cx="65.8" cy="88.8" r="1.1" fill="#FFFDF8"/>
+  <circle cx="91.8" cy="88.8" r="1.1" fill="#FFFDF8"/>
+  <path d="M74 100 Q80 106 86 100" fill="none" stroke="#3E423B" stroke-width="2.8" stroke-linecap="round"/>
+  <ellipse cx="57" cy="99" rx="5" ry="3" fill="#F8B9C1" opacity=".85"/>
+  <ellipse cx="103" cy="99" rx="5" ry="3" fill="#F8B9C1" opacity=".85"/>
+</svg>

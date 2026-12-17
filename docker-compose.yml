@@ -1,0 +1,44 @@
+# 热量PK 服务端 Docker Compose（单实例 + 本地数据卷；Docker 用仓库根目录 .env）
+# 用法：
+#   cp .env.example .env && 编辑 .env（至少填真实 AI 配置；联调可临时 AI_MOCK=1 但 NODE_ENV=production 会拒绝启动）
+#   docker compose up -d --build
+#   docker compose ps && docker compose logs -f
+#   curl http://127.0.0.1:8787/api/health
+# 数据持久化在 ./data（app.db 与 uploads/），备份/恢复见 scripts/backup.sh、scripts/restore.sh 与 README。
+# 说明：本机开发环境未安装 Docker，本文件未实际执行 docker compose 验证（见 README/DELIVERY）。
+services:
+  app:
+    build:
+      context: .
+      dockerfile: apps/server/Dockerfile
+    image: reliang-pk-server:1.0.0
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      # 容器内固定数据路径（与 Dockerfile 的 VOLUME /app/data 对应）
+      DATABASE_PATH: /app/data/app.db
+      UPLOAD_DIR: /app/data/uploads
+      TEMP_DIR: /app/data/tmp
+    ports:
+      # 端口与 .env 中 PORT 保持一致（默认 8787）；若用 Caddy/Nginx 反代，请改为 "127.0.0.1:8787:8787"
+      - "${PORT:-8787}:${PORT:-8787}"
+    volumes:
+      - ./data:/app/data
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:'+(process.env.PORT||8787)+'/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))",
+        ]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "5"

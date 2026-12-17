@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 52" fill="none" role="img" aria-label="小碗">
+  <!-- 手绘小碗：奶油碗身 + 鼠尾草绿描边 + 热气 + 蜜桃小爱心 -->
+  <path d="M9 26.4C10.2 37.4 17 45.2 28 45.2 39 45.2 45.8 37.4 47 26.4" fill="#FFF8EC" stroke="#8FA98A" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M7 26C18 28.6 38 28.6 49 26" stroke="#8FA98A" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M22.4 45.6c1.8 2.4 9.4 2.4 11.2 0" stroke="#8FA98A" stroke-width="1.9" stroke-linecap="round"/>
+  <!-- 热气 -->
+  <path d="M22.4 18.6c-2-3 1.6-4.6 0-8.2M31.6 17.8c-2-3 1.6-4.6 0-8.2" stroke="#B5D2AF" stroke-width="1.9" stroke-linecap="round"/>
+  <!-- 碗身小爱心 -->
+  <path d="M28 39.8c-3-2.2-4.6-4.2-4.6-6.2 0-1.5 1.1-2.6 2.5-2.6 1 0 1.7.5 2.1 1.1.4-.6 1.1-1.1 2.1-1.1 1.4 0 2.5 1.1 2.5 2.6 0 2-1.6 4-4.6 6.2Z" fill="#F4A98E"/>
+  <!-- 小星点 -->
+  <circle cx="47.6" cy="12.4" r="1.7" fill="#F4A98E"/>
+  <circle cx="8.4" cy="14.6" r="1.5" fill="#B5D2AF"/>
+</svg>

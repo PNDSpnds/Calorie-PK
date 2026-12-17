@@ -1,0 +1,867 @@
+/* ==========================================================================
+   主页 Home（§10.4 / §11.4）— 两列错落纸卡画布 + 轻涂鸦 + 手写菜名
+   颜色/阴影/字体/间距全部取自 theme.css 的 tokens；本文件只做主页布局。
+   ========================================================================== */
+
+.home-page {
+  position: relative;
+}
+
+.home-content {
+  position: relative;
+}
+
+/* ---------- 顶部：日期切换 + 刷新 ---------- */
+.home-head {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.home-head__tools {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: -2px;
+}
+
+.home-refresh {
+  width: 44px;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ink-3);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color var(--dur-fast, 0.15s) ease, color var(--dur-fast, 0.15s) ease;
+}
+
+.home-refresh svg {
+  width: 20px;
+  height: 20px;
+}
+
+.home-refresh:active {
+  background: var(--surface-warm);
+  color: var(--ink-1);
+}
+
+.home-refresh:focus-visible {
+  outline: 2px solid var(--sage-400);
+  outline-offset: 2px;
+}
+
+.home-refresh:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.home-refresh:disabled svg {
+  animation: home-spin 0.9s linear infinite;
+}
+
+@keyframes home-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ---------- 下拉刷新 ---------- */
+.home-pull {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin: 0 0 2px;
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--ink-3);
+  letter-spacing: 0.02em;
+  user-select: none;
+  pointer-events: none;
+}
+
+/* ---------- 状态：加载 / 错误 / 空 ---------- */
+.home-state {
+  padding: 40px 12px 28px;
+}
+
+.home-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 30px;
+  animation: fade-in 0.3s ease both;
+}
+
+.home-empty__doodle {
+  width: 152px;
+  max-width: 52%;
+  height: auto;
+  margin-bottom: -2px;
+  opacity: 0.92;
+  pointer-events: none;
+}
+
+.home-empty .state {
+  padding-top: 10px;
+}
+
+.home-empty .state__text {
+  max-width: 240px;
+}
+
+/* ---------- 今日体重卡（m04144-4：混入卡片流，默认第一张；空态也保留入口） ---------- */
+.home-weight-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  width: 100%;
+  padding: 11px 12px 12px;
+  border: none;
+  border-radius: 18px;
+  background: var(--card-home);
+  box-shadow: var(--shadow-card);
+  color: var(--ink-1);
+  text-align: left;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transform: rotate(var(--tilt, 0deg));
+  transform-origin: 50% 42%;
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.home-weight-card:active {
+  transform: rotate(0deg) scale(0.98);
+  box-shadow: var(--shadow-soft);
+}
+
+.home-weight-card:focus-visible {
+  outline: 2px solid var(--sage-400);
+  outline-offset: 3px;
+}
+
+.home-weight-card__top {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 20px;
+}
+
+.home-weight-card__icon {
+  display: inline-flex;
+  width: 18px;
+  height: 18px;
+  color: var(--sage-700);
+}
+
+.home-weight-card__icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.home-weight-card__label {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink-3);
+  letter-spacing: 0.02em;
+}
+
+.home-weight-card__value {
+  display: inline-flex;
+  align-items: baseline;
+  font-family: var(--font-hand);
+  font-size: 28px;
+  line-height: 1.08;
+  color: var(--ink-1);
+  white-space: nowrap;
+}
+
+.home-weight-card__unit {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-2);
+  margin-left: 2px;
+}
+
+.home-weight-card__dash {
+  font-family: var(--font-hand);
+  font-size: 26px;
+  color: var(--ink-4);
+  letter-spacing: 0.1em;
+}
+
+.home-weight-card__edit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 32px;
+  padding: 0 12px;
+  margin-top: 2px;
+  border: 1px solid var(--sage-200);
+  border-radius: 999px;
+  background: var(--sage-50);
+  color: var(--sage-700);
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  transition: background-color 0.15s ease, transform 0.12s ease;
+}
+
+.home-weight-card:active .home-weight-card__edit {
+  background: var(--sage-100);
+}
+
+.home-empty .home-weight-card {
+  width: 100%;
+  max-width: 236px;
+  margin-bottom: 16px;
+}
+
+/* ---------- 画布：两列错落纸卡 ---------- */
+.home-canvas {
+  position: relative;
+  margin-top: 4px;
+  padding-bottom: 12px;
+  animation: fade-in 0.28s ease both;
+}
+
+.home-cols {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.home-col {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/* 左右错落：右列整体下沉约三分之一卡片高度 */
+.home-col--right {
+  padding-top: 34px;
+}
+
+/* ---------- 涂鸦（很轻，全部在卡片之下） ---------- */
+.home-doodles {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: visible;
+}
+
+.home-doodle {
+  position: absolute;
+  height: auto;
+  user-select: none;
+  pointer-events: none;
+}
+
+.home-doodle--leaf {
+  width: 44px;
+  top: 8px;
+  left: -10px;
+  opacity: 0.8;
+  transform: rotate(-8deg);
+}
+
+.home-doodle--heart {
+  width: 30px;
+  top: -6px;
+  right: 4px;
+  opacity: 0.85;
+  transform: rotate(8deg);
+}
+
+.home-doodle--smile {
+  width: 32px;
+  bottom: 128px;
+  left: -8px;
+  opacity: 0.68;
+  transform: rotate(-8deg);
+}
+
+.home-doodle--cloud {
+  width: 76px;
+  bottom: 12px;
+  left: 0;
+  opacity: 0.72;
+  transform: rotate(-3deg);
+}
+
+.home-doodle--squiggle {
+  width: 46px;
+  bottom: 82px;
+  right: -6px;
+  opacity: 0.78;
+  transform: rotate(10deg);
+}
+
+/* ---------- 纸卡通用 ---------- */
+.food-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: 100%;
+  padding: 8px 8px 10px;
+  border: none;
+  border-radius: 18px;
+  background: var(--card-home);
+  box-shadow: var(--shadow-card);
+  color: var(--ink-1);
+  text-align: left;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transform: rotate(var(--tilt, 0deg));
+  transform-origin: 50% 42%;
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.food-card:active {
+  transform: rotate(0deg) scale(0.98);
+  box-shadow: var(--shadow-soft);
+}
+
+.food-card:focus-visible {
+  outline: 2px solid var(--sage-400);
+  outline-offset: 3px;
+}
+
+.food-card--photo {
+  min-height: 182px;
+}
+
+.food-card--note {
+  justify-content: space-between;
+  background: #fbf8f2;
+  padding: 12px 12px 8px;
+  min-height: 96px;
+}
+
+/* ---------- 照片卡 ---------- */
+.food-card__photo {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--sage-50);
+}
+
+.food-card__photo--pending {
+  background: #f1eee8;
+}
+
+.food-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: inherit;
+}
+
+.food-img--placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.food-img--placeholder img {
+  width: 46%;
+  height: auto;
+  opacity: 0.5;
+}
+
+.food-card__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-height: 46px;
+  padding: 8px 6px 2px;
+}
+
+.food-card--note .food-card__meta {
+  min-height: 0;
+  padding: 8px 2px 2px;
+}
+
+.food-card__name {
+  font-family: var(--font-hand);
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--ink-1);
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.food-card--note .food-card__name {
+  font-size: 18px;
+  line-height: 1.45;
+  white-space: normal;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  word-break: break-word;
+}
+
+.food-card__line {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+  min-width: 0;
+}
+
+.food-card__kcal {
+  flex: none;
+  font-family: var(--font-hand);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--ink-2);
+  white-space: nowrap;
+}
+
+.food-card__line .source {
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.food-card__line .source-dot {
+  font-size: 11px;
+  line-height: 1;
+  color: var(--ink-4);
+}
+
+/* ---------- 待处理卡片（识别中 / 失败） ---------- */
+.pending-card {
+  cursor: default;
+  user-select: none;
+}
+
+.pending-card:active {
+  transform: rotate(var(--tilt, 0deg));
+  box-shadow: var(--shadow-card);
+}
+
+.pending-card--note {
+  justify-content: flex-start;
+}
+
+.pending-card__note {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 4px 4px 0;
+}
+
+.pending-card__kind {
+  font-family: var(--font-sans);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  color: var(--ink-4);
+}
+
+.pending-card__text {
+  font-family: var(--font-hand);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--ink-1);
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  word-break: break-word;
+}
+
+.pending-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: rgba(251, 249, 246, 0.72);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-2);
+  animation: fade-in 0.2s ease both;
+}
+
+.pending-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 6px 2px;
+}
+
+.pending-card--note .pending-card__body {
+  padding: 8px 2px 2px;
+}
+
+.pending-card__status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 24px;
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  color: var(--ink-3);
+}
+
+.pending-card__error {
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--danger);
+  word-break: break-word;
+}
+
+.pending-card__old {
+  align-self: flex-start;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--surface-warm);
+  font-family: var(--font-sans);
+  font-size: 11px;
+  line-height: 1.6;
+  color: var(--ink-3);
+}
+
+.pending-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.pending-card__actions .btn {
+  padding: 0 11px;
+}
+
+/* ---------- 添加动作表 / 文字添加 / 修正 ---------- */
+.home-sheet-note {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 1.65;
+  color: var(--ink-3);
+}
+
+.home-capture-error {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.home-capture-error .field__error {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.text-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.text-form__textarea {
+  min-height: 104px;
+  padding-top: 12px;
+  line-height: 1.55;
+  resize: none;
+}
+
+.edit-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.edit-form .field__hint {
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* ---------- 详情弹层 ---------- */
+.detail {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.detail-photo {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 16px;
+  overflow: hidden;
+  background: var(--sage-50);
+}
+
+.detail-note {
+  display: flex;
+  align-items: center;
+  min-height: 100px;
+  padding: 20px 16px;
+  border-radius: 16px;
+  background: #fbf8f2;
+}
+
+.detail-note__text {
+  font-family: var(--font-hand);
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--ink-1);
+  word-break: break-word;
+}
+
+.detail-head {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.detail-name {
+  font-family: var(--font-sans);
+  font-size: 23px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--ink-1);
+  word-break: break-word;
+}
+
+.detail-calories {
+  font-family: var(--font-sans);
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+  color: var(--ink-1);
+}
+
+.detail-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line-soft);
+}
+
+.detail-row {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.detail-row__label {
+  flex: none;
+  width: 60px;
+  color: var(--ink-3);
+}
+
+.detail-row__value {
+  flex: 1;
+  min-width: 0;
+  color: var(--ink-2);
+  word-break: break-word;
+}
+
+.detail-row .source {
+  font-size: 12px;
+}
+
+.detail-readonly {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--ink-3);
+  text-align: center;
+}
+
+/* ---------- 加载骨架（两列四卡） ---------- */
+.home-skel {
+  padding-top: 12px;
+}
+
+.home-skel .home-cols {
+  z-index: 0;
+}
+
+.home-skel__card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 8px 8px 12px;
+  border-radius: 18px;
+  background: var(--card-home);
+  box-shadow: var(--shadow-soft);
+}
+
+.home-skel__card--note {
+  justify-content: center;
+  min-height: 104px;
+  padding: 16px 14px;
+}
+
+.home-skel__img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 10px;
+}
+
+.home-skel__line {
+  width: 78%;
+  height: 14px;
+  margin-left: 4px;
+  border-radius: 7px;
+}
+
+.home-skel__line--short {
+  width: 52%;
+}
+
+/* ---------- FAB ---------- */
+.home-fab {
+  position: fixed;
+  right: max(20px, calc(50vw - 240px + 20px));
+  bottom: calc(var(--nav-h) + var(--safe-bottom) + 16px);
+  z-index: 25;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border: none;
+  border-radius: 50%;
+  background: linear-gradient(145deg, var(--fab-from), var(--fab-to));
+  color: var(--fab-plus);
+  box-shadow: var(--shadow-fab);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.home-fab svg {
+  width: 26px;
+  height: 26px;
+}
+
+.home-fab:active {
+  transform: scale(0.94);
+}
+
+.home-fab:focus-visible {
+  outline: 2px solid var(--sage-500);
+  outline-offset: 3px;
+}
+
+.home-fab:disabled {
+  opacity: 0.42;
+  cursor: default;
+  transform: none;
+}
+
+/* ---------- 窄屏适配（360 / 320） ---------- */
+@media (max-width: 375px) {
+  .home-cols {
+    gap: 12px;
+  }
+
+  .home-col {
+    gap: 18px;
+  }
+
+  .home-col--right {
+    padding-top: 28px;
+  }
+
+  .food-card__name {
+    font-size: 18px;
+  }
+
+  .food-card--note .food-card__name {
+    font-size: 17px;
+  }
+
+  .food-card__kcal {
+    font-size: 14px;
+  }
+
+  .food-card__line {
+    gap: 3px;
+  }
+
+  .food-card__line .source {
+    font-size: 10px;
+  }
+
+  .pending-card__actions .btn {
+    padding: 0 10px;
+  }
+}
+
+@media (max-width: 330px) {
+  .home-cols {
+    gap: 10px;
+  }
+
+  .food-card {
+    padding: 6px 6px 8px;
+    border-radius: 16px;
+  }
+
+  .food-card__name {
+    font-size: 17px;
+  }
+
+  .food-card--note .food-card__name {
+    font-size: 16px;
+  }
+}
+
+/* ---------- 降低动效偏好 ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .home-canvas,
+  .home-empty,
+  .pending-overlay {
+    animation: none;
+  }
+
+  .home-refresh:disabled svg {
+    animation: none;
+  }
+
+  .food-card,
+  .home-fab {
+    transition: none;
+  }
+}

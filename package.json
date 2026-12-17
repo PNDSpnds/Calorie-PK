@@ -1,0 +1,26 @@
+{
+  "name": "reliang-pk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "热量PK — 双人每日热量记录与对比（Android App + 自建 Node/Fastify/SQLite 后端）",
+  "packageManager": "pnpm@9.15.9",
+  "scripts": {
+    "dev:server": "pnpm --filter @reliang-pk/server dev",
+    "dev:mobile": "pnpm --filter @reliang-pk/mobile dev",
+    "build": "pnpm --filter @reliang-pk/mobile build && pnpm --filter @reliang-pk/server build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "test:shared": "pnpm --filter @reliang-pk/shared test",
+    "test:server": "pnpm --filter @reliang-pk/server test",
+    "test:mobile": "pnpm --filter @reliang-pk/mobile test",
+    "test:e2e": "playwright test",
+    "e2e": "playwright test",
+    "start:backend": "node scripts/start-backend.mjs",
+    "android:sync": "pnpm --filter @reliang-pk/mobile android:sync",
+    "android:apk": "pnpm --filter @reliang-pk/mobile android:apk"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.1",
+    "typescript": "^5.6.3"
+  }
+}

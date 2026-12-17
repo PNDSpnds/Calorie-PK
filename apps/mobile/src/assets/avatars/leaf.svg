@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="叶子头像">
+  <title>叶子</title>
+  <circle cx="80" cy="80" r="74" fill="#D5E5CE"/>
+  <ellipse cx="82" cy="133" rx="32" ry="6" fill="#B9D2B0" opacity=".55"/>
+  <!-- stem -->
+  <path d="M79 124 C79 133 77 139 70 143" fill="none" stroke="#6F8C66" stroke-width="5" stroke-linecap="round"/>
+  <!-- leaf body -->
+  <path d="M76 126 C46 116 36 88 46 62 C54 42 74 30 98 30 C104 52 104 78 98 96 C92 114 86 122 76 126 Z" fill="#8CA886"/>
+  <!-- lower shade for depth -->
+  <path d="M76 126 C86 122 92 114 98 96 C100 89 101 82 102 74 C92 92 84 108 70 118 C72 121 74 124 76 126 Z" fill="#7C9876" opacity=".55"/>
+  <!-- highlight -->
+  <path d="M58 64 C62 52 70 44 80 40" fill="none" stroke="#E9F1E4" stroke-width="5" stroke-linecap="round" opacity=".85"/>
+  <!-- midrib near the base -->
+  <path d="M79 122 C80 116 82 110 84 105" fill="none" stroke="#6F8C66" stroke-width="3.2" stroke-linecap="round" opacity=".7"/>
+  <!-- face -->
+  <circle cx="67" cy="82" r="3.7" fill="#3E423B"/>
+  <circle cx="93" cy="82" r="3.7" fill="#3E423B"/>
+  <circle cx="65.8" cy="80.8" r="1.1" fill="#FFFDF8"/>
+  <circle cx="91.8" cy="80.8" r="1.1" fill="#FFFDF8"/>
+  <path d="M74 92 Q80 99 86 92" fill="none" stroke="#3E423B" stroke-width="2.8" stroke-linecap="round"/>
+  <ellipse cx="57" cy="93" rx="5" ry="3" fill="#F3A79A" opacity=".6"/>
+  <ellipse cx="99" cy="93" rx="5" ry="3" fill="#F3A79A" opacity=".6"/>
+</svg>

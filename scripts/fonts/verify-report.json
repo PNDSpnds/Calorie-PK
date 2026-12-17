@@ -1,0 +1,101 @@
+{
+  "generatedAt": "2026-12-16T01:08:22.511Z",
+  "mode": "gb2312-l1",
+  "expectedChars": 4086,
+  "keyWords": [
+    "热量",
+    "鸡胸肉沙拉",
+    "卤牛肉",
+    "酸奶水果燕麦碗",
+    "绑定",
+    "解绑",
+    "历史",
+    "房间",
+    "今日",
+    "便签",
+    "减脂",
+    "热量PK",
+    "Good Day!",
+    "Keep Going!"
+  ],
+  "fonts": [
+    {
+      "file": "LXGWWenKai-Regular.woff2",
+      "family": "LXGW WenKai",
+      "weight": 400,
+      "exists": true,
+      "bytes": 929868,
+      "magic": "wOF2",
+      "sfntBytes": 1946768,
+      "glyphs": 4294,
+      "missingHard": [],
+      "missingSoft": [
+        "☺",
+        "✔",
+        "✕",
+        "✖"
+      ],
+      "missingKey": [],
+      "internalFamily": null
+    },
+    {
+      "file": "LXGWWenKai-Medium.woff2",
+      "family": "LXGW WenKai",
+      "weight": 600,
+      "exists": true,
+      "bytes": 932672,
+      "magic": "wOF2",
+      "sfntBytes": 1914356,
+      "glyphs": 4294,
+      "missingHard": [],
+      "missingSoft": [
+        "☺",
+        "✔",
+        "✕",
+        "✖"
+      ],
+      "missingKey": [],
+      "internalFamily": null
+    },
+    {
+      "file": "NotoSerifSC-Regular.woff2",
+      "family": "Noto Serif SC",
+      "weight": 400,
+      "exists": true,
+      "bytes": 749628,
+      "magic": "wOF2",
+      "sfntBytes": 1716524,
+      "glyphs": 4456,
+      "missingHard": [],
+      "missingSoft": [
+        "☺",
+        "✔",
+        "✕",
+        "✖"
+      ],
+      "missingKey": [],
+      "internalFamily": null
+    },
+    {
+      "file": "NotoSerifSC-Bold.woff2",
+      "family": "Noto Serif SC",
+      "weight": 700,
+      "exists": true,
+      "bytes": 772664,
+      "magic": "wOF2",
+      "sfntBytes": 1716392,
+      "glyphs": 4456,
+      "missingHard": [],
+      "missingSoft": [
+        "☺",
+        "✔",
+        "✕",
+        "✖"
+      ],
+      "missingKey": [],
+      "internalFamily": null
+    }
+  ],
+  "ok": true,
+  "totalBytes": 3384832
+}

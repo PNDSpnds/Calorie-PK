@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="蜜桃头像">
+  <title>蜜桃</title>
+  <circle cx="80" cy="80" r="74" fill="#FBE1D1"/>
+  <ellipse cx="80" cy="135" rx="36" ry="6" fill="#F3CBB4" opacity=".65"/>
+  <!-- leaves + stem -->
+  <path d="M80 56 C80 48 80 42 82 36" fill="none" stroke="#6F8C66" stroke-width="5" stroke-linecap="round"/>
+  <path d="M80 55 C68 42 54 38 42 42 C46 55 60 62 78 60 Z" fill="#7C9473"/>
+  <path d="M80 55 C86 42 98 34 112 34 C110 48 98 58 83 59 Z" fill="#93AE88"/>
+  <path d="M80 54 C84 47 92 42 100 41" fill="none" stroke="#E6EFE0" stroke-width="2.6" stroke-linecap="round" opacity=".8"/>
+  <!-- peach body -->
+  <path d="M80 58 C66 40 38 44 36 70 C34 96 52 122 80 134 C108 122 126 96 124 70 C122 44 94 40 80 58 Z" fill="#F6AB8E"/>
+  <!-- soft lower shade -->
+  <path d="M80 134 C104 123 122 100 124 76 C120 100 102 122 80 134 Z" fill="#EE987C" opacity=".55"/>
+  <!-- highlight -->
+  <path d="M48 80 C47 68 53 56 63 48" fill="none" stroke="#FCD9C6" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+  <!-- face -->
+  <circle cx="67" cy="88" r="3.7" fill="#3E423B"/>
+  <circle cx="93" cy="88" r="3.7" fill="#3E423B"/>
+  <circle cx="65.8" cy="86.8" r="1.1" fill="#FFFDF8"/>
+  <circle cx="91.8" cy="86.8" r="1.1" fill="#FFFDF8"/>
+  <path d="M74 98 Q80 105 86 98" fill="none" stroke="#3E423B" stroke-width="2.8" stroke-linecap="round"/>
+  <ellipse cx="55" cy="98" rx="5.5" ry="3.2" fill="#F2876C" opacity=".55"/>
+  <ellipse cx="105" cy="98" rx="5.5" ry="3.2" fill="#F2876C" opacity=".55"/>
+</svg>

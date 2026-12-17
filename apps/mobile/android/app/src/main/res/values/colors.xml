@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 品牌色与前端 theme.css 的 sage 色阶一致（仅原生启动/状态栏使用） -->
+    <color name="colorPrimary">#5f7a58</color>
+    <color name="colorPrimaryDark">#2f5d38</color>
+    <color name="colorAccent">#7c9473</color>
+    <!-- 状态栏 / 导航栏底色：与 theme.css 的纸面色 paper 一致（m04144-8） -->
+    <color name="pagePaper">#F6F5F1</color>
+</resources>

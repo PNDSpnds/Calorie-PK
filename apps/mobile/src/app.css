@@ -1,0 +1,211 @@
+/* ==========================================================================
+   app.css — 全局外壳样式：启动占位、连接失败页、错误边界、服务器设置面板、
+   通用提示条（notice）。设计变量与基础组件（按钮/输入/卡片/弹层/Toast/TabBar）
+   在 theme.css；各页面自有样式在 pages 目录的 *.css。
+   ========================================================================== */
+
+/* ---------- 启动占位（§10.1）：暖色背景 + logo + 一句话 + 小 spinner；不伪造进度 ---------- */
+.boot-splash {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background:
+    radial-gradient(120% 62% at 100% 0%, rgba(248, 227, 224, 0.5) 0%, rgba(248, 227, 224, 0) 62%),
+    radial-gradient(110% 60% at 0% 100%, rgba(213, 229, 206, 0.45) 0%, rgba(213, 229, 206, 0) 68%),
+    linear-gradient(180deg, #fbf7f0 0%, var(--paper) 100%);
+}
+.boot-splash__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 6px;
+}
+.boot-splash__logo {
+  width: 84px;
+  height: 84px;
+  border-radius: 22px;
+  box-shadow: 0 10px 26px rgba(95, 80, 55, 0.14);
+  margin-bottom: 8px;
+}
+.boot-splash__brand {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--ink-1);
+  letter-spacing: 0.05em;
+}
+.boot-splash__text {
+  font-size: 13px;
+  color: var(--ink-3);
+  margin-bottom: 14px;
+}
+
+/* ---------- 连接失败页 / 错误边界 ---------- */
+.connection-screen__inner,
+.error-screen__inner {
+  width: 100%;
+  max-width: 340px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 24px 0;
+}
+.connection-screen__title,
+.error-screen__title {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--ink-1);
+  margin: 14px 0 8px;
+}
+.connection-screen__text,
+.error-screen__text {
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: var(--ink-3);
+  max-width: 300px;
+}
+.connection-screen__server {
+  margin-top: 10px;
+  font-size: 12px;
+  color: var(--ink-4);
+  word-break: break-all;
+}
+.connection-screen__hint {
+  margin-top: 14px;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--ink-4);
+  max-width: 280px;
+}
+.connection-screen__actions,
+.error-screen__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  margin-top: 20px;
+}
+.error-screen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: var(--paper);
+}
+.error-screen__logo {
+  width: 72px;
+  height: 72px;
+  border-radius: 20px;
+}
+
+/* ---------- 通用提示条（登录失效 / 切换服务器 / 表单级提示等） ---------- */
+.notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  border-radius: 14px;
+  padding: 10px 12px;
+  font-size: 13px;
+  line-height: 1.55;
+  background: var(--surface-warm);
+  color: var(--ink-2);
+}
+.notice--danger {
+  background: var(--danger-bg);
+  color: var(--danger);
+  border: 1px solid rgba(168, 78, 68, 0.16);
+}
+.notice--sage {
+  background: var(--sage-50);
+  color: var(--on-sage);
+  border: 1px solid rgba(124, 148, 115, 0.2);
+}
+.notice__icon {
+  flex: none;
+  margin-top: 1px;
+}
+
+/* ---------- 服务器设置面板（登录页 / 注册页 / 设置页 / 连接失败页共用） ---------- */
+.server-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+.server-note {
+  font-size: 12.5px;
+  line-height: 1.65;
+  color: var(--ink-3);
+  margin-bottom: 12px;
+}
+.server-actions {
+  display: flex;
+  gap: 10px;
+  align-items: stretch;
+  margin-top: 2px;
+}
+.server-actions > .btn {
+  flex: 1;
+}
+.server-status {
+  min-height: 20px;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--ink-3);
+  word-break: break-word;
+}
+.server-status:empty {
+  display: none;
+}
+.server-status--ok {
+  color: var(--ink-2);
+}
+.server-status--error {
+  color: var(--danger);
+}
+.server-status__ok {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  text-align: left;
+}
+.server-status__icon {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  margin-top: 1px;
+  border-radius: 50%;
+  background: var(--sage-200);
+  color: var(--on-sage);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.server-status__title {
+  display: block;
+  font-weight: 600;
+  color: var(--ink-1);
+  line-height: 1.45;
+}
+.server-status__detail {
+  display: block;
+  font-size: 12px;
+  color: var(--ink-3);
+  line-height: 1.5;
+  margin-top: 1px;
+}
+
+/* ---------- 页面进入动效（尊重减少动效设置） ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

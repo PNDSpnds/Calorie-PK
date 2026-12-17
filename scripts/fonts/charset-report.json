@@ -1,0 +1,474 @@
+{
+  "generatedAt": "2026-12-16T01:06:38.579Z",
+  "mode": "gb2312-l1",
+  "repoRoot": "C:\\Users\\demo\\Desktop\\code\\双人每日热量减肥app",
+  "charset": {
+    "sha256": "84f0fb3217901eb7ccf3f8131f90e2748cdb0e59c4534c0133c54b3b247b772d",
+    "total": 4086,
+    "gb2312Level1": 3755,
+    "gb2312Level2": 77,
+    "ascii": 95,
+    "symbols": 139,
+    "commonExtras": 6,
+    "scanned": 42,
+    "scannedTotal": 1293,
+    "notInGb2312": 159,
+    "notInGb2312List": "£¥§©®°±²¶·×÷‐‑‒–—‘’“”†‡•…‧‰′″‹›※℃™←↑→↓↔−≈≠≤≥■□▲△▼▽◆◇○◎●★☆☺♡♥✓✔✕✖、。〈〉《》「」『』【】〔〕〖〗垚燚犇猋羴骉！％（），０１２３４５６７８９：；？ＡＢＣＤＥＦＧＨＩＪＫＬＭＮＯＰＱＲＳＴＵＶＷＸＹＺａｂｃｄｅｆｇｈｉｊｋｌｍｎｏｐｑｒｓｔｕｖｗｘｙｚ｜～￥",
+    "missingL1": [],
+    "missingL2": [],
+    "l1Only": true,
+    "scanFiles": [
+      {
+        "file": "热量PK_APP_开发提示词.md",
+        "chars": 1243,
+        "newChars": 1243
+      },
+      {
+        "file": "packages/shared/src/index.ts",
+        "chars": 248,
+        "newChars": 10
+      },
+      {
+        "file": "apps/server/src/ai/mock.ts",
+        "chars": 236,
+        "newChars": 7
+      },
+      {
+        "file": "apps/server/src/app.ts",
+        "chars": 166,
+        "newChars": 3
+      },
+      {
+        "file": "apps/server/src/lib/crypto.ts",
+        "chars": 98,
+        "newChars": 3
+      },
+      {
+        "file": "apps/server/src/lib/time.ts",
+        "chars": 100,
+        "newChars": 3
+      },
+      {
+        "file": "apps/mobile/src/components/Avatar.tsx",
+        "chars": 57,
+        "newChars": 2
+      },
+      {
+        "file": "apps/mobile/src/lib/api.ts",
+        "chars": 98,
+        "newChars": 2
+      },
+      {
+        "file": "apps/mobile/src/lib/server.ts",
+        "chars": 146,
+        "newChars": 2
+      },
+      {
+        "file": "apps/server/src/db/index.ts",
+        "chars": 119,
+        "newChars": 2
+      },
+      {
+        "file": "apps/server/src/media/image.ts",
+        "chars": 209,
+        "newChars": 2
+      },
+      {
+        "file": "apps/server/src/validation.ts",
+        "chars": 123,
+        "newChars": 2
+      },
+      {
+        "file": "apps/mobile/src/App.tsx",
+        "chars": 102,
+        "newChars": 1
+      },
+      {
+        "file": "apps/mobile/src/components/ErrorBoundary.tsx",
+        "chars": 71,
+        "newChars": 1
+      },
+      {
+        "file": "apps/mobile/src/components/StateView.tsx",
+        "chars": 29,
+        "newChars": 1
+      },
+      {
+        "file": "apps/mobile/src/lib/image.ts",
+        "chars": 112,
+        "newChars": 1
+      },
+      {
+        "file": "apps/mobile/src/theme.css",
+        "chars": 112,
+        "newChars": 1
+      },
+      {
+        "file": "apps/server/migrations/001_init.sql",
+        "chars": 167,
+        "newChars": 1
+      },
+      {
+        "file": "apps/server/src/ai/parse.ts",
+        "chars": 92,
+        "newChars": 1
+      },
+      {
+        "file": "apps/server/src/config.ts",
+        "chars": 190,
+        "newChars": 1
+      },
+      {
+        "file": "apps/server/src/index.ts",
+        "chars": 114,
+        "newChars": 1
+      },
+      {
+        "file": "apps/server/src/lib/rate-limit.ts",
+        "chars": 115,
+        "newChars": 1
+      },
+      {
+        "file": "apps/server/src/media/cleanup.ts",
+        "chars": 136,
+        "newChars": 1
+      },
+      {
+        "file": "apps/server/src/services/pairing.ts",
+        "chars": 194,
+        "newChars": 1
+      },
+      {
+        "file": "apps/mobile/capacitor.config.ts",
+        "chars": 39,
+        "newChars": 0
+      },
+      {
+        "file": "apps/mobile/index.html",
+        "chars": 18,
+        "newChars": 0
+      },
+      {
+        "file": "apps/mobile/package.json",
+        "chars": 7,
+        "newChars": 0
+      },
+      {
+        "file": "apps/mobile/src/app.css",
+        "chars": 90,
+        "newChars": 0
+      },
+      {
+        "file": "apps/mobile/src/components/BootScreens.tsx",
+        "chars": 109,
+        "newChars": 0
+      },
+      {
+        "file": "apps/mobile/src/components/DateBar.tsx",
+        "chars": 65,
+        "newChars": 0
+      },
+      {
+        "file": "apps/mobile/src/components/Icons.tsx",
+        "chars": 46,
+        "newChars": 0
+      },
+      {
+        "file": "apps/mobile/src/components/ServerPanel.tsx",
+        "chars": 158,
+        "newChars": 0
+      },
+      {
+        "file": "apps/mobile/src/components/Sheet.tsx",
+        "chars": 94,
+        "newChars": 0
+      },
+      {
+        "file": "apps/mobile/src/components/TabBar.tsx",
+        "chars": 44,
+        "newChars": 0
+      },
+      {
+        "file": "apps/mobile/src/components/Toast.tsx",
+        "chars": 39,
+        "newChars": 0
+      },
+      {
+        "file": "apps/mobile/src/components/TopBar.tsx",
+        "chars": 45,
+        "newChars": 0
+      },
+      {
+        "file": "apps/mobile/src/lib/capture.ts",
+        "chars": 105,
+        "newChars": 0
+      },
+      {
+        "file": "apps/mobile/src/lib/date.ts",
+        "chars": 67,
+        "newChars": 0
+      },
+      {
+        "file": "apps/mobile/src/lib/errors.ts",
+        "chars": 197,
+        "newChars": 0
+      },
+      {
+        "file": "apps/mobile/src/lib/health.ts",
+        "chars": 57,
+        "newChars": 0
+      },
+      {
+        "file": "apps/mobile/src/lib/id.ts",
+        "chars": 25,
+        "newChars": 0
+      },
+      {
+        "file": "apps/mobile/src/lib/localStore.ts",
+        "chars": 171,
+        "newChars": 0
+      },
+      {
+        "file": "apps/mobile/src/lib/media.ts",
+        "chars": 102,
+        "newChars": 0
+      },
+      {
+        "file": "apps/mobile/src/lib/overlay.ts",
+        "chars": 85,
+        "newChars": 0
+      },
+      {
+        "file": "apps/mobile/src/lib/types.ts",
+        "chars": 30,
+        "newChars": 0
+      },
+      {
+        "file": "apps/mobile/src/main.tsx",
+        "chars": 6,
+        "newChars": 0
+      },
+      {
+        "file": "apps/mobile/src/pages/AboutPage.tsx",
+        "chars": 29,
+        "newChars": 0
+      },
+      {
+        "file": "apps/mobile/src/pages/HomePage.tsx",
+        "chars": 48,
+        "newChars": 0
+      },
+      {
+        "file": "apps/mobile/src/pages/LoginPage.tsx",
+        "chars": 32,
+        "newChars": 0
+      },
+      {
+        "file": "apps/mobile/src/pages/MePage.tsx",
+        "chars": 29,
+        "newChars": 0
+      },
+      {
+        "file": "apps/mobile/src/pages/OnboardingPage.tsx",
+        "chars": 41,
+        "newChars": 0
+      },
+      {
+        "file": "apps/mobile/src/pages/PrivacyPage.tsx",
+        "chars": 30,
+        "newChars": 0
+      },
+      {
+        "file": "apps/mobile/src/pages/ProfilePage.tsx",
+        "chars": 31,
+        "newChars": 0
+      },
+      {
+        "file": "apps/mobile/src/pages/RegisterPage.tsx",
+        "chars": 28,
+        "newChars": 0
+      },
+      {
+        "file": "apps/mobile/src/pages/RoomPage.tsx",
+        "chars": 28,
+        "newChars": 0
+      },
+      {
+        "file": "apps/mobile/src/pages/SettingsPage.tsx",
+        "chars": 33,
+        "newChars": 0
+      },
+      {
+        "file": "apps/mobile/src/pages/WeightHistoryPage.tsx",
+        "chars": 27,
+        "newChars": 0
+      },
+      {
+        "file": "apps/mobile/src/pages/WeightPage.tsx",
+        "chars": 28,
+        "newChars": 0
+      },
+      {
+        "file": "apps/mobile/src/state/SessionContext.tsx",
+        "chars": 139,
+        "newChars": 0
+      },
+      {
+        "file": "apps/mobile/vite.config.ts",
+        "chars": 45,
+        "newChars": 0
+      },
+      {
+        "file": "apps/server/config/prompts/food-photo.zh.md",
+        "chars": 366,
+        "newChars": 0
+      },
+      {
+        "file": "apps/server/config/prompts/food-text.zh.md",
+        "chars": 294,
+        "newChars": 0
+      },
+      {
+        "file": "apps/server/package.json",
+        "chars": 12,
+        "newChars": 0
+      },
+      {
+        "file": "apps/server/src/ai/factory.ts",
+        "chars": 77,
+        "newChars": 0
+      },
+      {
+        "file": "apps/server/src/ai/openai.ts",
+        "chars": 189,
+        "newChars": 0
+      },
+      {
+        "file": "apps/server/src/ai/types.ts",
+        "chars": 88,
+        "newChars": 0
+      },
+      {
+        "file": "apps/server/src/auth.ts",
+        "chars": 97,
+        "newChars": 0
+      },
+      {
+        "file": "apps/server/src/context.ts",
+        "chars": 76,
+        "newChars": 0
+      },
+      {
+        "file": "apps/server/src/dto.ts",
+        "chars": 34,
+        "newChars": 0
+      },
+      {
+        "file": "apps/server/src/errors.ts",
+        "chars": 187,
+        "newChars": 0
+      },
+      {
+        "file": "apps/server/src/fastify.d.ts",
+        "chars": 31,
+        "newChars": 0
+      },
+      {
+        "file": "apps/server/src/lib/calc.ts",
+        "chars": 89,
+        "newChars": 0
+      },
+      {
+        "file": "apps/server/src/lib/text.ts",
+        "chars": 102,
+        "newChars": 0
+      },
+      {
+        "file": "apps/server/src/prompts.ts",
+        "chars": 72,
+        "newChars": 0
+      },
+      {
+        "file": "apps/server/src/routes/index.ts",
+        "chars": 126,
+        "newChars": 0
+      },
+      {
+        "file": "apps/server/src/services/accounts.ts",
+        "chars": 100,
+        "newChars": 0
+      },
+      {
+        "file": "apps/server/src/services/foods.ts",
+        "chars": 250,
+        "newChars": 0
+      },
+      {
+        "file": "apps/server/src/services/media.ts",
+        "chars": 83,
+        "newChars": 0
+      },
+      {
+        "file": "apps/server/src/services/room-data.ts",
+        "chars": 100,
+        "newChars": 0
+      },
+      {
+        "file": "apps/server/src/services/weights.ts",
+        "chars": 86,
+        "newChars": 0
+      },
+      {
+        "file": "apps/server/src/types.ts",
+        "chars": 50,
+        "newChars": 0
+      },
+      {
+        "file": "packages/shared/package.json",
+        "chars": 33,
+        "newChars": 0
+      },
+      {
+        "file": "packages/shared/src/index.test.ts",
+        "chars": 134,
+        "newChars": 0
+      }
+    ],
+    "scanFilesCount": 83
+  },
+  "fonts": [
+    {
+      "file": "LXGWWenKai-Regular.woff2",
+      "family": "LXGW WenKai",
+      "weight": 400,
+      "desc": "手写体 Regular（对应 CSS font-weight: 400）",
+      "bytes": 929868,
+      "kb": 908.1
+    },
+    {
+      "file": "LXGWWenKai-Medium.woff2",
+      "family": "LXGW WenKai",
+      "weight": 500,
+      "desc": "手写体 Medium（theme.css 声明为字重 500–700，同时充当 Bold 档）",
+      "bytes": 932672,
+      "kb": 910.8
+    },
+    {
+      "file": "NotoSerifSC-Regular.woff2",
+      "family": "Noto Serif SC",
+      "weight": 400,
+      "desc": "衬线体 Regular（变量字体钉 wght=400）",
+      "bytes": 749628,
+      "kb": 732.1
+    },
+    {
+      "file": "NotoSerifSC-Bold.woff2",
+      "family": "Noto Serif SC",
+      "weight": 700,
+      "desc": "衬线体 Bold（变量字体钉 wght=700；theme.css 声明为字重 500–800）",
+      "bytes": 772664,
+      "kb": 754.6
+    }
+  ],
+  "totalBytes": 3384832
+}

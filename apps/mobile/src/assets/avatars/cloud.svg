@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="云朵头像">
+  <title>云朵</title>
+  <circle cx="80" cy="80" r="74" fill="#D9E8F0"/>
+  <!-- tiny sky dots -->
+  <circle cx="38" cy="42" r="3" fill="#FFFDF8" opacity=".85"/>
+  <circle cx="128" cy="40" r="2.4" fill="#FFFDF8" opacity=".75"/>
+  <circle cx="136" cy="118" r="2.8" fill="#FFFDF8" opacity=".7"/>
+  <!-- soft shadow under cloud -->
+  <ellipse cx="84" cy="124" rx="42" ry="7" fill="#BFD3DF" opacity=".55"/>
+  <!-- cloud -->
+  <path d="M52 116 C38 116 28 106 30 93 C32 80 44 74 56 78 C56 58 74 45 91 51 C101 38 128 42 131 64 C144 64 153 76 151 90 C156 96 153 108 141 114 C138 116 134 116 130 116 Z" fill="#FFFDF8"/>
+  <path d="M56 78 C56 68 60 60 68 55 C62 64 61 72 62 80 Z" fill="#EEF4F7"/>
+  <!-- face -->
+  <circle cx="68" cy="92" r="3.7" fill="#3E423B"/>
+  <circle cx="92" cy="92" r="3.7" fill="#3E423B"/>
+  <circle cx="66.8" cy="90.8" r="1.1" fill="#FFFDF8"/>
+  <circle cx="90.8" cy="90.8" r="1.1" fill="#FFFDF8"/>
+  <path d="M74 102 Q80 108 86 102" fill="none" stroke="#3E423B" stroke-width="2.8" stroke-linecap="round"/>
+  <ellipse cx="57" cy="101" rx="5" ry="3" fill="#F4B2A4" opacity=".65"/>
+  <ellipse cx="103" cy="101" rx="5" ry="3" fill="#F4B2A4" opacity=".65"/>
+</svg>
